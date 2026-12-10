@@ -1,0 +1,5 @@
+# arma-reforger-tool-2026 gems (build csdt-28f0ee)
+source "https://rubygems.org"
+
+gem "rake"
+# znx4-1c92
