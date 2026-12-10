@@ -1,0 +1,8 @@
+# csdt-28f0ee
+*.gem
+*.tsbuildinfo
+Thumbs.db
+luac.out
+.DS_Store
+.bundle/
+# xm6t-34f7
